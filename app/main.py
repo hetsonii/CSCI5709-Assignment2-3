@@ -12,11 +12,13 @@ import logging
 
 from fastapi import FastAPI, Request, status
 from fastapi.middleware.cors import CORSMiddleware
+from starlette.middleware.base import BaseHTTPMiddleware
 from fastapi.responses import JSONResponse
 from fastapi.exceptions import RequestValidationError
 
 from app.database import Base, engine
 from app.routers import auth, groups, expenses
+from prometheus_fastapi_instrumentator import Instrumentator
 
 logging.basicConfig(level=logging.INFO)
 
@@ -24,6 +26,16 @@ logging.basicConfig(level=logging.INFO)
 # system migrations would be managed with Alembic; for this assignment's
 # scope, create_all is sufficient and was chosen for deployment simplicity.
 Base.metadata.create_all(bind=engine)
+
+
+class SecurityHeadersMiddleware(BaseHTTPMiddleware):
+	async def dispatch(self, request: Request, call_next):
+		response = await call_next(request)
+		response.headers["X-Content-Type-Options"] = "nosniff"
+		response.headers["X-Frame-Options"] = "DENY"
+		response.headers["Content-Security-Policy"] = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'"
+		response.headers["Server"] = "LEDGR"
+		return response
 
 app = FastAPI(
     title="LEDGR API",
@@ -48,6 +60,10 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+# Security headers middleware (added before CORS in the middleware stack
+# because middleware executes in reverse order of addition).
+app.add_middleware(SecurityHeadersMiddleware)
+
 
 @app.exception_handler(RequestValidationError)
 async def validation_exception_handler(request: Request, exc: RequestValidationError):
@@ -70,6 +86,8 @@ async def validation_exception_handler(request: Request, exc: RequestValidationE
 app.include_router(auth.router)
 app.include_router(groups.router)
 app.include_router(expenses.router)
+
+Instrumentator().instrument(app).expose(app)
 
 
 @app.get("/", tags=["Health"])

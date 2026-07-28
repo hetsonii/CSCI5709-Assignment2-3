@@ -18,6 +18,7 @@ they could read/write expenses for groups they do belong to.
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.orm import Session, joinedload
 
+from app.cache import expenses_cache
 from app.database import get_db
 from app.models import Group, GroupMember, Expense, ExpenseShare, User
 from app.schemas import ExpenseCreateRequest, ExpenseResponse, ExpenseListResponse
@@ -125,6 +126,11 @@ def create_expense(
 
     db.commit()
     db.refresh(expense)
+
+    # New expense invalidates the cached list for this group so the next
+    # read reflects it instead of serving a stale snapshot for up to 30s.
+    expenses_cache.invalidate(group_id)
+
     return expense
 
 
@@ -145,6 +151,12 @@ def list_expenses(
     """Return every expense recorded in a group, most recent first, with each expense's per-person shares."""
     _assert_group_membership(db, group_id, current_user.id)
 
+    # Membership is still re-checked above on every call; only the
+    # expensive query + serialization below is skipped on a cache hit.
+    cached = expenses_cache.get(group_id)
+    if cached is not None:
+        return cached
+
     expenses = (
         db.query(Expense)
         .options(joinedload(Expense.shares))
@@ -153,8 +165,10 @@ def list_expenses(
         .all()
     )
 
-    return ExpenseListResponse(
+    response = ExpenseListResponse(
         group_id=group_id,
         total_expenses=len(expenses),
         expenses=expenses,
     )
+    expenses_cache.set(group_id, response)
+    return response

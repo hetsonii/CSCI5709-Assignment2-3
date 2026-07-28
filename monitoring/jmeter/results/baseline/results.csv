@@ -1,0 +1,564 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1785190675968,285,POST login,200,OK,Light Load 1-1,text,true,,599,242,1,1,http://backend:8000/api/v1/auth/login,284,0,49
+1785190676814,4,GET index.html,200,OK,Light Load 1-1,text,true,,706,377,1,1,http://frontend/,4,0,2
+1785190677326,1,GET JS bundle,200,OK,Light Load 1-1,text,true,,242758,401,1,1,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190677828,15,GET group detail,200,OK,Light Load 1-1,text,true,,3014,431,1,1,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,15,0,0
+1785190678263,209,POST login,200,OK,Light Load 1-2,text,true,,599,242,2,2,http://backend:8000/api/v1/auth/login,209,0,1
+1785190678973,2,GET index.html,200,OK,Light Load 1-2,text,true,,706,377,2,2,http://frontend/,2,0,1
+1785190679478,1,GET JS bundle,200,OK,Light Load 1-2,text,true,,242758,401,2,2,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190679980,111,GET group detail,200,OK,Light Load 1-2,text,true,,3014,431,2,2,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,111,0,0
+1785190680424,624,POST login,200,OK,Light Load 1-3,text,true,,599,242,3,3,http://backend:8000/api/v1/auth/login,624,0,1
+1785190682931,3,GET index.html,200,OK,Light Load 1-3,text,true,,706,377,3,3,http://frontend/,3,0,1
+1785190683435,1,GET JS bundle,200,OK,Light Load 1-3,text,true,,242758,401,3,3,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190678343,3998,GET expenses list,200,OK,Light Load 1-1,text,true,,10370879,440,3,3,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,3949,0,0
+1785190683937,232,GET group detail,200,OK,Light Load 1-3,text,true,,3014,431,3,3,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,232,0,0
+1785190684331,3,GET index.html,200,OK,Light Load 1-1,text,true,,706,377,3,3,http://frontend/,3,0,0
+1785190684835,2,GET JS bundle,200,OK,Light Load 1-1,text,true,,242758,401,4,4,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190684804,514,POST login,200,OK,Light Load 1-4,text,true,,599,242,4,4,http://backend:8000/api/v1/auth/login,514,0,1
+1785190685820,3,GET index.html,200,OK,Light Load 1-4,text,true,,706,377,4,4,http://frontend/,3,0,2
+1785190685338,952,GET group detail,200,OK,Light Load 1-1,text,true,,3014,431,4,4,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,952,0,0
+1785190686324,2,GET JS bundle,200,OK,Light Load 1-4,text,true,,242758,401,4,4,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190686827,470,GET group detail,200,OK,Light Load 1-4,text,true,,3014,431,4,4,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,470,0,0
+1785190680592,6471,GET expenses list,200,OK,Light Load 1-2,text,true,,10370879,440,5,5,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,6111,0,0
+1785190687803,1119,POST login,200,OK,Light Load 1-5,text,true,,599,242,5,5,http://backend:8000/api/v1/auth/login,1119,0,3
+1785190688960,3,GET index.html,200,OK,Light Load 1-2,text,true,,706,377,5,5,http://frontend/,3,0,0
+1785190689424,2,GET index.html,200,OK,Light Load 1-5,text,true,,706,377,5,5,http://frontend/,2,0,1
+1785190689464,1,GET JS bundle,200,OK,Light Load 1-2,text,true,,242758,401,5,5,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190689927,1,GET JS bundle,200,OK,Light Load 1-5,text,true,,242758,401,5,5,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190689966,454,GET group detail,200,OK,Light Load 1-2,text,true,,3014,431,5,5,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,454,0,0
+1785190690799,497,POST login,200,OK,Light Load 1-6,text,true,,599,242,6,6,http://backend:8000/api/v1/auth/login,497,0,2
+1785190690429,886,GET group detail,200,OK,Light Load 1-5,text,true,,3014,431,6,6,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,886,0,0
+1785190691797,2,GET index.html,200,OK,Light Load 1-6,text,true,,706,377,6,6,http://frontend/,2,0,1
+1785190692300,1,GET JS bundle,200,OK,Light Load 1-6,text,true,,242758,401,6,6,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190692802,2051,GET group detail,200,OK,Light Load 1-6,text,true,,3014,431,7,7,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,2051,0,0
+1785190693798,1163,POST login,200,OK,Light Load 1-7,text,true,,599,242,7,7,http://backend:8000/api/v1/auth/login,1163,0,5
+1785190695463,1,GET index.html,200,OK,Light Load 1-7,text,true,,706,377,7,7,http://frontend/,1,0,0
+1785190695965,2,GET JS bundle,200,OK,Light Load 1-7,text,true,,242758,401,7,7,http://frontend/assets/index-D6Q1cdzw.js,2,0,0
+1785190684670,13215,GET expenses list,200,OK,Light Load 1-3,text,true,,10370879,440,8,8,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,12951,0,0
+1785190696468,2548,GET group detail,200,OK,Light Load 1-7,text,true,,3014,431,8,8,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,2548,0,0
+1785190696797,2305,POST login,200,OK,Light Load 1-8,text,true,,599,242,8,8,http://backend:8000/api/v1/auth/login,2305,0,2
+1785190699602,2,GET index.html,200,OK,Light Load 1-8,text,true,,706,377,8,8,http://frontend/,2,0,1
+1785190700105,1,GET JS bundle,200,OK,Light Load 1-8,text,true,,242758,401,9,9,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190698408,3734,POST add expense,201,Created,Light Load 1-3,text,true,,546,719,9,9,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,3734,0,0
+1785190702645,2,GET index.html,200,OK,Light Load 1-3,text,true,,706,377,9,9,http://frontend/,2,0,0
+1785190703148,2,GET JS bundle,200,OK,Light Load 1-3,text,true,,242758,401,10,10,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190699793,4011,POST login,200,OK,Light Load 1-9,text,true,,599,243,10,10,http://backend:8000/api/v1/auth/login,4011,0,1
+1785190700608,3431,GET group detail,200,OK,Light Load 1-8,text,true,,3014,431,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,3431,0,0
+1785190704307,1,GET index.html,200,OK,Light Load 1-9,text,true,,706,377,10,10,http://frontend/,1,0,0
+1785190703651,889,GET group detail,200,OK,Light Load 1-3,text,true,,3014,431,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,889,0,0
+1785190702791,1780,POST login,200,OK,Light Load 1-10,text,true,,599,243,10,10,http://backend:8000/api/v1/auth/login,1779,0,1
+1785190687798,16784,GET expenses list,200,OK,Light Load 1-4,text,true,,10370879,440,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,16728,0,0
+1785190704809,2,GET JS bundle,200,OK,Light Load 1-9,text,true,,242758,401,10,10,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190705072,4,GET index.html,200,OK,Light Load 1-10,text,true,,706,377,10,10,http://frontend/,4,0,3
+1785190705577,3,GET JS bundle,200,OK,Light Load 1-10,text,true,,242758,401,10,10,http://frontend/assets/index-D6Q1cdzw.js,2,0,0
+1785190686791,19956,GET expenses list,200,OK,Light Load 1-1,text,true,,10370879,440,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,19884,0,0
+1785190705313,1837,GET group detail,200,OK,Light Load 1-9,text,true,,3014,431,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,1837,0,0
+1785190707259,2,GET index.html,200,OK,Light Load 1-1,text,true,,706,377,10,10,http://frontend/,2,0,0
+1785190706081,1397,GET group detail,200,OK,Light Load 1-10,text,true,,3014,431,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,1397,0,0
+1785190707762,2,GET JS bundle,200,OK,Light Load 1-1,text,true,,242758,401,10,10,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190705095,3920,POST add expense,201,Created,Light Load 1-4,text,true,,548,721,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,3920,0,0
+1785190708265,1217,GET group detail,200,OK,Light Load 1-1,text,true,,3014,431,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,1217,0,0
+1785190709516,3,GET index.html,200,OK,Light Load 1-4,text,true,,706,377,10,10,http://frontend/,2,0,0
+1785190710019,2,GET JS bundle,200,OK,Light Load 1-4,text,true,,242758,401,10,10,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190690921,22831,GET expenses list,200,OK,Light Load 1-2,text,true,,10370879,440,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,22785,0,0
+1785190691815,22160,GET expenses list,200,OK,Light Load 1-5,text,true,,10370879,440,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,22100,0,0
+1785190715640,2,GET index.html,200,OK,Light Load 1-2,text,true,,706,377,10,10,http://frontend/,2,0,0
+1785190715873,2,GET index.html,200,OK,Light Load 1-5,text,true,,706,377,10,10,http://frontend/,2,0,0
+1785190716144,2,GET JS bundle,200,OK,Light Load 1-2,text,true,,242758,401,10,10,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190716376,2,GET JS bundle,200,OK,Light Load 1-5,text,true,,242758,401,10,10,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190710523,5779,GET group detail,200,OK,Light Load 1-4,text,true,,3014,431,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,5779,0,0
+1785190716879,1040,GET group detail,200,OK,Light Load 1-5,text,true,,3014,431,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,1040,0,0
+1785190716646,1460,GET group detail,200,OK,Light Load 1-2,text,true,,3014,431,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,1460,0,0
+1785190695355,23985,GET expenses list,200,OK,Light Load 1-6,text,true,,10370879,440,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,23649,0,0
+1785190721226,3,GET index.html,200,OK,Light Load 1-6,text,true,,706,377,10,10,http://frontend/,3,0,0
+1785190721730,1,GET JS bundle,200,OK,Light Load 1-6,text,true,,242758,401,10,10,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190722232,3807,GET group detail,200,OK,Light Load 1-6,text,true,,3014,431,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,3807,0,0
+1785190699515,25186,GET expenses list,200,OK,Light Load 1-7,text,true,,10371295,440,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,25048,0,0
+1785190726587,2,GET index.html,200,OK,Light Load 1-7,text,true,,706,377,10,10,http://frontend/,2,0,0
+1785190727090,2,GET JS bundle,200,OK,Light Load 1-7,text,true,,242758,401,10,10,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190727593,2222,GET group detail,200,OK,Light Load 1-7,text,true,,3014,431,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,2222,0,0
+1785190705041,31869,GET expenses list,200,OK,Light Load 1-3,text,true,,10371295,440,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,31792,0,0
+1785190704541,32755,GET expenses list,200,OK,Light Load 1-8,text,true,,10371295,440,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,32655,0,0
+1785190739182,3,GET index.html,200,OK,Light Load 1-8,text,true,,706,377,10,10,http://frontend/,3,0,0
+1785190739686,2,GET JS bundle,200,OK,Light Load 1-8,text,true,,242758,401,10,10,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190738794,3292,POST add expense,201,Created,Light Load 1-3,text,true,,546,719,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,3292,0,0
+1785190742597,4,GET index.html,200,OK,Light Load 1-3,text,true,,706,377,10,10,http://frontend/,4,0,3
+1785190743102,1,GET JS bundle,200,OK,Light Load 1-3,text,true,,242758,401,10,10,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190707978,35700,GET expenses list,200,OK,Light Load 1-10,text,true,,10371713,440,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,33334,0,0
+1785190707650,36304,GET expenses list,200,OK,Light Load 1-9,text,true,,10371713,440,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,33768,0,0
+1785190746976,2,GET index.html,200,OK,Light Load 1-10,text,true,,706,377,10,10,http://frontend/,2,0,0
+1785190740188,5388,GET group detail,200,OK,Light Load 1-8,text,true,,3014,431,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,5388,0,0
+1785190747253,3,GET index.html,200,OK,Light Load 1-9,text,true,,706,377,10,10,http://frontend/,3,0,0
+1785190743604,2255,GET group detail,200,OK,Light Load 1-3,text,true,,3014,431,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,2255,0,2
+1785190747479,2,GET JS bundle,200,OK,Light Load 1-10,text,true,,242758,401,10,10,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190747757,1,GET JS bundle,200,OK,Light Load 1-9,text,true,,242758,401,10,10,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190718607,28384,GET expenses list,200,OK,Light Load 1-2,text,true,,10371713,440,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,28228,0,0
+1785190709986,35923,GET expenses list,200,OK,Light Load 1-1,text,true,,10371713,440,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,35857,0,0
+1785190748915,2,GET index.html,200,OK,Light Load 1-2,text,true,,706,377,10,10,http://frontend/,2,0,1
+1785190749212,2,GET index.html,200,OK,Light Load 1-1,text,true,,706,377,10,10,http://frontend/,2,0,1
+1785190749418,1,GET JS bundle,200,OK,Light Load 1-2,text,true,,242758,401,10,10,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190718420,29601,GET expenses list,200,OK,Light Load 1-5,text,true,,10371713,440,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,29529,0,0
+1785190749715,2,GET JS bundle,200,OK,Light Load 1-1,text,true,,242758,401,10,10,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190749951,2,GET index.html,200,OK,Light Load 1-5,text,true,,706,377,10,10,http://frontend/,1,0,1
+1785190750453,2,GET JS bundle,200,OK,Light Load 1-5,text,true,,242758,401,10,10,http://frontend/assets/index-D6Q1cdzw.js,2,0,0
+1785190747982,4448,GET group detail,200,OK,Light Load 1-10,text,true,,3014,431,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,4448,0,0
+1785190718179,33027,GET expenses list,200,OK,Light Load 1-4,text,true,,10371713,440,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,32984,0,0
+1785190748259,4452,GET group detail,200,OK,Light Load 1-9,text,true,,3014,431,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,4451,0,0
+1785190750218,2542,GET group detail,200,OK,Light Load 1-1,text,true,,3014,431,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,2542,0,0
+1785190749920,3038,GET group detail,200,OK,Light Load 1-2,text,true,,3014,431,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,3038,0,1
+1785190750956,2112,GET group detail,200,OK,Light Load 1-5,text,true,,3014,431,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,2112,0,1
+1785190753128,1,GET index.html,200,OK,Light Load 1-4,text,true,,706,377,10,10,http://frontend/,1,0,1
+1785190753630,2,GET JS bundle,200,OK,Light Load 1-4,text,true,,242758,401,10,10,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190726540,28514,GET expenses list,200,OK,Light Load 1-6,text,true,,10371713,440,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,28446,0,0
+1785190754133,2665,GET group detail,200,OK,Light Load 1-4,text,true,,3014,431,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,2665,0,0
+1785190756979,2,GET index.html,200,OK,Light Load 1-6,text,true,,706,377,10,10,http://frontend/,2,0,1
+1785190757483,3,GET JS bundle,200,OK,Light Load 1-6,text,true,,242758,401,10,10,http://frontend/assets/index-D6Q1cdzw.js,2,0,0
+1785190730315,27585,GET expenses list,200,OK,Light Load 1-7,text,true,,10371713,440,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,27530,0,0
+1785190757987,3080,GET group detail,200,OK,Light Load 1-6,text,true,,3014,431,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,3080,0,1
+1785190759821,3332,POST add expense,201,Created,Light Load 1-7,text,true,,546,719,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,3332,0,13
+1785190763655,2,GET index.html,200,OK,Light Load 1-7,text,true,,706,377,10,10,http://frontend/,2,0,1
+1785190764158,4,GET JS bundle,200,OK,Light Load 1-7,text,true,,242758,401,10,10,http://frontend/assets/index-D6Q1cdzw.js,3,0,0
+1785190764663,2916,GET group detail,200,OK,Light Load 1-7,text,true,,3014,431,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,2916,0,0
+1785190747492,31897,GET expenses list,200,OK,Light Load 1-8,text,true,,10372129,440,9,9,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,31825,0,0
+1785190747775,35863,GET expenses list,200,OK,Light Load 1-3,text,true,,10372129,440,8,8,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,35795,0,0
+1785190752931,31351,GET expenses list,200,OK,Light Load 1-10,text,true,,10372129,440,7,7,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,31277,0,0
+1785190753459,32139,GET expenses list,200,OK,Light Load 1-2,text,true,,10372129,440,6,6,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,31770,0,0
+1785190757299,29234,GET expenses list,200,OK,Light Load 1-4,text,true,,10372129,440,5,5,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,28920,0,0
+1785190753568,32979,GET expenses list,200,OK,Light Load 1-5,text,true,,10372129,440,4,4,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,32574,0,0
+1785190753211,33717,GET expenses list,200,OK,Light Load 1-9,text,true,,10372129,440,3,3,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,33676,0,0
+1785190753260,33763,GET expenses list,200,OK,Light Load 1-1,text,true,,10372129,440,2,2,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,33724,0,0
+1785190761568,25961,GET expenses list,200,OK,Light Load 1-6,text,true,,10372545,440,1,1,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,25921,0,0
+1785190788909,219,POST login,200,OK,Moderate Load 2-1,text,true,,599,243,1,1,http://backend:8000/api/v1/auth/login,219,0,6
+1785190789629,2,GET index.html,200,OK,Moderate Load 2-1,text,true,,706,377,1,1,http://frontend/,2,0,2
+1785190790132,1,GET JS bundle,200,OK,Moderate Load 2-1,text,true,,242758,401,2,2,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190790115,209,POST login,200,OK,Moderate Load 2-2,text,true,,599,243,2,2,http://backend:8000/api/v1/auth/login,209,0,1
+1785190790634,12,GET group detail,200,OK,Moderate Load 2-1,text,true,,3014,431,2,2,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,12,0,0
+1785190790827,2,GET index.html,200,OK,Moderate Load 2-2,text,true,,706,377,2,2,http://frontend/,2,0,2
+1785190791330,2,GET JS bundle,200,OK,Moderate Load 2-2,text,true,,242758,401,3,3,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190791309,208,POST login,200,OK,Moderate Load 2-3,text,true,,599,243,3,3,http://backend:8000/api/v1/auth/login,208,0,0
+1785190791833,97,GET group detail,200,OK,Moderate Load 2-2,text,true,,3014,431,3,3,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,97,0,0
+1785190792018,2,GET index.html,200,OK,Moderate Load 2-3,text,true,,706,377,3,3,http://frontend/,2,0,1
+1785190792521,1,GET JS bundle,200,OK,Moderate Load 2-3,text,true,,242758,401,4,4,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190792511,260,POST login,200,OK,Moderate Load 2-4,text,true,,599,242,4,4,http://backend:8000/api/v1/auth/login,260,0,1
+1785190793273,1,GET index.html,200,OK,Moderate Load 2-4,text,true,,706,377,4,4,http://frontend/,1,0,0
+1785190793023,664,GET group detail,200,OK,Moderate Load 2-3,text,true,,3014,431,4,4,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,664,0,0
+1785190793775,2,GET JS bundle,200,OK,Moderate Load 2-4,text,true,,242758,401,5,5,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190793702,636,POST login,200,OK,Moderate Load 2-5,text,true,,599,242,5,5,http://backend:8000/api/v1/auth/login,636,0,1
+1785190794277,187,GET group detail,200,OK,Moderate Load 2-4,text,true,,3014,431,5,5,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,187,0,0
+1785190794840,3,GET index.html,200,OK,Moderate Load 2-5,text,true,,706,377,5,5,http://frontend/,3,0,1
+1785190795344,1,GET JS bundle,200,OK,Moderate Load 2-5,text,true,,242758,401,6,6,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190794904,1401,POST login,200,OK,Moderate Load 2-6,text,true,,599,242,7,7,http://backend:8000/api/v1/auth/login,1401,0,0
+1785190791147,5315,GET expenses list,200,OK,Moderate Load 2-1,text,true,,10372545,440,7,7,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,5276,0,0
+1785190796806,2,GET index.html,200,OK,Moderate Load 2-6,text,true,,706,377,7,7,http://frontend/,2,0,1
+1785190796102,813,POST login,200,OK,Moderate Load 2-7,text,true,,599,242,7,7,http://backend:8000/api/v1/auth/login,813,0,0
+1785190796971,2,GET index.html,200,OK,Moderate Load 2-1,text,true,,706,377,7,7,http://frontend/,2,0,0
+1785190797308,2,GET JS bundle,200,OK,Moderate Load 2-6,text,true,,242758,401,8,8,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190797417,3,GET index.html,200,OK,Moderate Load 2-7,text,true,,706,377,8,8,http://frontend/,3,0,2
+1785190797474,3,GET JS bundle,200,OK,Moderate Load 2-1,text,true,,242758,401,8,8,http://frontend/assets/index-D6Q1cdzw.js,2,0,0
+1785190795846,1928,GET group detail,200,OK,Moderate Load 2-5,text,true,,3014,431,8,8,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,1928,0,0
+1785190797921,1,GET JS bundle,200,OK,Moderate Load 2-7,text,true,,242758,401,8,8,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190797811,958,GET group detail,200,OK,Moderate Load 2-6,text,true,,3014,431,9,9,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,958,0,0
+1785190797304,1466,POST login,200,OK,Moderate Load 2-8,text,true,,599,242,9,9,http://backend:8000/api/v1/auth/login,1466,0,1
+1785190799272,2,GET index.html,200,OK,Moderate Load 2-8,text,true,,706,377,9,9,http://frontend/,2,0,1
+1785190797978,1780,GET group detail,200,OK,Moderate Load 2-1,text,true,,3014,431,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,1779,0,0
+1785190799775,1,GET JS bundle,200,OK,Moderate Load 2-8,text,true,,242758,401,10,10,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190798423,1639,GET group detail,200,OK,Moderate Load 2-7,text,true,,3014,431,10,10,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,1639,0,0
+1785190798500,1607,POST login,200,OK,Moderate Load 2-9,text,true,,599,242,10,10,http://backend:8000/api/v1/auth/login,1607,0,1
+1785190799700,516,POST login,200,OK,Moderate Load 2-10,text,true,,599,242,10,10,http://backend:8000/api/v1/auth/login,516,0,1
+1785190800609,2,GET index.html,200,OK,Moderate Load 2-9,text,true,,706,377,10,10,http://frontend/,2,0,1
+1785190800718,2,GET index.html,200,OK,Moderate Load 2-10,text,true,,706,377,10,10,http://frontend/,2,0,1
+1785190801112,1,GET JS bundle,200,OK,Moderate Load 2-9,text,true,,242758,401,11,11,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190801222,2,GET JS bundle,200,OK,Moderate Load 2-10,text,true,,242758,401,11,11,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190800277,3975,GET group detail,200,OK,Moderate Load 2-8,text,true,,3014,431,14,14,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,3975,0,0
+1785190800900,6984,POST login,200,OK,Moderate Load 2-11,text,true,,599,242,17,17,http://backend:8000/api/v1/auth/login,6984,0,1
+1785190803933,3951,POST login,200,OK,Moderate Load 2-14,text,true,,599,243,17,17,http://backend:8000/api/v1/auth/login,3951,0,1
+1785190802100,5784,POST login,200,OK,Moderate Load 2-12,text,true,,599,242,17,17,http://backend:8000/api/v1/auth/login,5784,0,1
+1785190803301,4583,POST login,200,OK,Moderate Load 2-13,text,true,,599,243,17,17,http://backend:8000/api/v1/auth/login,4583,0,0
+1785190804356,3544,POST login,200,OK,Moderate Load 2-15,text,true,,599,243,17,17,http://backend:8000/api/v1/auth/login,3544,0,1
+1785190801724,6281,GET group detail,200,OK,Moderate Load 2-10,text,true,,3014,431,18,18,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,6281,0,0
+1785190809730,4,GET index.html,200,OK,Moderate Load 2-14,text,true,,706,377,18,18,http://frontend/,4,0,2
+1785190809730,4,GET index.html,200,OK,Moderate Load 2-12,text,true,,706,377,18,18,http://frontend/,4,0,2
+1785190809730,4,GET index.html,200,OK,Moderate Load 2-13,text,true,,706,377,18,18,http://frontend/,4,0,2
+1785190809730,4,GET index.html,200,OK,Moderate Load 2-11,text,true,,706,377,18,18,http://frontend/,4,0,2
+1785190809747,4,GET index.html,200,OK,Moderate Load 2-15,text,true,,706,377,18,18,http://frontend/,4,0,2
+1785190810235,2,GET JS bundle,200,OK,Moderate Load 2-13,text,true,,242758,401,18,18,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190810235,2,GET JS bundle,200,OK,Moderate Load 2-14,text,true,,242758,401,18,18,http://frontend/assets/index-D6Q1cdzw.js,2,0,0
+1785190810235,3,GET JS bundle,200,OK,Moderate Load 2-12,text,true,,242758,401,18,18,http://frontend/assets/index-D6Q1cdzw.js,2,0,0
+1785190810236,2,GET JS bundle,200,OK,Moderate Load 2-11,text,true,,242758,401,18,18,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190810252,1,GET JS bundle,200,OK,Moderate Load 2-15,text,true,,242758,401,18,18,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190801614,8168,GET group detail,200,OK,Moderate Load 2-9,text,true,,3014,431,19,19,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,8168,0,0
+1785190792430,17364,GET expenses list,200,OK,Moderate Load 2-2,text,true,,10372545,440,19,19,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,15575,0,0
+1785190808101,6435,POST login,200,OK,Moderate Load 2-17,text,true,,599,243,22,22,http://backend:8000/api/v1/auth/login,6435,0,1
+1785190805557,7635,POST login,200,OK,Moderate Load 2-16,text,true,,599,243,22,22,http://backend:8000/api/v1/auth/login,7635,0,1
+1785190815038,1,GET index.html,200,OK,Moderate Load 2-16,text,true,,706,377,22,22,http://frontend/,1,0,1
+1785190815038,2,GET index.html,200,OK,Moderate Load 2-17,text,true,,706,377,22,22,http://frontend/,2,0,1
+1785190810754,4334,GET group detail,200,OK,Moderate Load 2-15,text,true,,3014,431,22,22,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,4334,0,0
+1785190809300,6138,POST login,200,OK,Moderate Load 2-18,text,true,,599,243,23,23,http://backend:8000/api/v1/auth/login,6137,0,2
+1785190815540,2,GET JS bundle,200,OK,Moderate Load 2-17,text,true,,242758,401,23,23,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190815540,2,GET JS bundle,200,OK,Moderate Load 2-16,text,true,,242758,401,23,23,http://frontend/assets/index-D6Q1cdzw.js,2,0,0
+1785190815941,1,GET index.html,200,OK,Moderate Load 2-18,text,true,,706,377,23,23,http://frontend/,1,0,0
+1785190794965,19686,GET expenses list,200,OK,Moderate Load 2-4,text,true,,10372545,440,23,23,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,19128,0,0
+1785190816443,3,GET JS bundle,200,OK,Moderate Load 2-18,text,true,,242758,401,23,23,http://frontend/assets/index-D6Q1cdzw.js,2,0,0
+1785190816504,3,GET index.html,200,OK,Moderate Load 2-4,text,true,,706,377,24,24,http://frontend/,3,0,0
+1785190817008,2,GET JS bundle,200,OK,Moderate Load 2-4,text,true,,242758,401,24,24,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190810738,8031,GET group detail,200,OK,Moderate Load 2-11,text,true,,3014,431,25,25,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,8030,0,0
+1785190810738,8031,GET group detail,200,OK,Moderate Load 2-14,text,true,,3014,431,25,25,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,8031,0,0
+1785190810738,8031,GET group detail,200,OK,Moderate Load 2-12,text,true,,3014,431,25,25,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,8031,0,0
+1785190810738,8031,GET group detail,200,OK,Moderate Load 2-13,text,true,,3014,431,25,25,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,8031,0,0
+1785190811647,7122,POST add expense,201,Created,Moderate Load 2-2,text,true,,548,721,25,25,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,7122,0,0
+1785190810501,8268,POST login,200,OK,Moderate Load 2-19,text,true,,599,243,25,25,http://backend:8000/api/v1/auth/login,8268,0,1
+1785190811700,7069,POST login,200,OK,Moderate Load 2-20,text,true,,599,243,25,25,http://backend:8000/api/v1/auth/login,7069,0,1
+1785190819269,3,GET index.html,200,OK,Moderate Load 2-2,text,true,,706,377,26,26,http://frontend/,3,0,0
+1785190819271,1,GET index.html,200,OK,Moderate Load 2-20,text,true,,706,377,26,26,http://frontend/,1,0,0
+1785190819271,2,GET index.html,200,OK,Moderate Load 2-19,text,true,,706,377,26,26,http://frontend/,2,0,0
+1785190794187,24022,GET expenses list,200,OK,Moderate Load 2-3,text,true,,10372545,440,26,26,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,23622,0,0
+1785190819773,2,GET JS bundle,200,OK,Moderate Load 2-2,text,true,,242758,401,26,26,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190819773,3,GET JS bundle,200,OK,Moderate Load 2-20,text,true,,242758,401,26,26,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190819774,2,GET JS bundle,200,OK,Moderate Load 2-19,text,true,,242758,401,26,26,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190820064,3,GET index.html,200,OK,Moderate Load 2-3,text,true,,706,377,26,26,http://frontend/,3,0,0
+1785190820568,3,GET JS bundle,200,OK,Moderate Load 2-3,text,true,,242758,401,27,27,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190814100,7788,POST login,200,OK,Moderate Load 2-22,text,true,,599,243,28,28,http://backend:8000/api/v1/auth/login,7787,0,1
+1785190822390,4,GET index.html,200,OK,Moderate Load 2-22,text,true,,706,377,28,28,http://frontend/,4,0,3
+1785190815314,7370,POST login,200,OK,Moderate Load 2-23,text,true,,599,242,29,29,http://backend:8000/api/v1/auth/login,7370,0,1
+1785190812902,9782,POST login,200,OK,Moderate Load 2-21,text,true,,599,243,29,29,http://backend:8000/api/v1/auth/login,9782,0,1
+1785190822894,3,GET JS bundle,200,OK,Moderate Load 2-22,text,true,,242758,401,29,29,http://frontend/assets/index-D6Q1cdzw.js,2,0,0
+1785190823186,2,GET index.html,200,OK,Moderate Load 2-23,text,true,,706,377,29,29,http://frontend/,2,0,1
+1785190823186,2,GET index.html,200,OK,Moderate Load 2-21,text,true,,706,377,29,29,http://frontend/,2,0,1
+1785190823689,2,GET JS bundle,200,OK,Moderate Load 2-23,text,true,,242758,401,29,29,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190823689,3,GET JS bundle,200,OK,Moderate Load 2-21,text,true,,242758,401,29,29,http://frontend/assets/index-D6Q1cdzw.js,2,0,0
+1785190816043,9028,GET group detail,200,OK,Moderate Load 2-16,text,true,,3014,431,31,31,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,9028,0,0
+1785190816501,8570,POST login,200,OK,Moderate Load 2-24,text,true,,599,242,31,31,http://backend:8000/api/v1/auth/login,8570,0,1
+1785190817702,7430,POST login,200,OK,Moderate Load 2-25,text,true,,599,242,31,31,http://backend:8000/api/v1/auth/login,7430,0,1
+1785190816043,9101,GET group detail,200,OK,Moderate Load 2-17,text,true,,3014,431,31,31,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,9101,0,0
+1785190825574,3,GET index.html,200,OK,Moderate Load 2-24,text,true,,706,377,31,31,http://frontend/,3,0,2
+1785190825634,2,GET index.html,200,OK,Moderate Load 2-25,text,true,,706,377,31,31,http://frontend/,2,0,1
+1785190826079,3,GET JS bundle,200,OK,Moderate Load 2-24,text,true,,242758,401,31,31,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190826138,2,GET JS bundle,200,OK,Moderate Load 2-25,text,true,,242758,401,32,32,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190816946,9721,GET group detail,200,OK,Moderate Load 2-18,text,true,,3014,431,32,32,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,9721,0,0
+1785190818904,7763,POST login,200,OK,Moderate Load 2-26,text,true,,599,242,32,32,http://backend:8000/api/v1/auth/login,7763,0,1
+1785190827169,3,GET index.html,200,OK,Moderate Load 2-26,text,true,,706,377,32,32,http://frontend/,3,0,2
+1785190827673,2,GET JS bundle,200,OK,Moderate Load 2-26,text,true,,242758,401,33,33,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190821300,9111,POST login,200,OK,Moderate Load 2-28,text,true,,599,242,35,35,http://backend:8000/api/v1/auth/login,9111,0,1
+1785190830915,1,GET index.html,200,OK,Moderate Load 2-28,text,true,,706,377,36,36,http://frontend/,1,0,0
+1785190831417,2,GET JS bundle,200,OK,Moderate Load 2-28,text,true,,242758,401,36,36,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190817511,16904,GET group detail,200,OK,Moderate Load 2-4,text,true,,3014,431,38,38,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,16904,0,0
+1785190798275,35576,GET expenses list,200,OK,Moderate Load 2-5,text,true,,10372545,440,39,39,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,35022,0,0
+1785190800258,33757,GET expenses list,200,OK,Moderate Load 2-1,text,true,,10372545,440,40,40,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,33688,0,0
+1785190835873,3,GET index.html,200,OK,Moderate Load 2-1,text,true,,706,377,41,41,http://frontend/,3,0,0
+1785190820276,15912,GET group detail,200,OK,Moderate Load 2-20,text,true,,3014,431,41,41,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,15912,0,0
+1785190836376,3,GET JS bundle,200,OK,Moderate Load 2-1,text,true,,242758,401,41,41,http://frontend/assets/index-D6Q1cdzw.js,2,0,0
+1785190821072,17349,GET group detail,200,OK,Moderate Load 2-3,text,true,,3014,431,43,43,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,17349,0,0
+1785190823398,15977,GET group detail,200,OK,Moderate Load 2-22,text,true,,3014,431,44,44,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,15977,0,0
+1785190827305,15867,POST login,200,OK,Moderate Load 2-33,text,true,,599,243,47,47,http://backend:8000/api/v1/auth/login,15867,0,2
+1785190799269,42618,GET expenses list,200,OK,Moderate Load 2-6,text,true,,10372545,440,47,47,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,38983,0,0
+1785190845065,1,GET index.html,200,OK,Moderate Load 2-33,text,true,,706,377,47,47,http://frontend/,1,0,1
+1785190845567,2,GET JS bundle,200,OK,Moderate Load 2-33,text,true,,242758,401,48,48,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190800565,44292,GET expenses list,200,OK,Moderate Load 2-7,text,true,,10372545,440,49,49,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,41256,0,0
+1785190848104,3,GET index.html,200,OK,Moderate Load 2-7,text,true,,706,377,50,50,http://frontend/,2,0,0
+1785190823700,23145,POST login,200,OK,Moderate Load 2-30,text,true,,599,243,50,50,http://backend:8000/api/v1/auth/login,23145,0,1
+1785190848607,3,GET JS bundle,200,OK,Moderate Load 2-7,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190848738,25,GET index.html,200,OK,Moderate Load 2-30,text,true,,706,377,50,50,http://frontend/,25,0,24
+1785190849264,2,GET JS bundle,200,OK,Moderate Load 2-30,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190824903,25440,POST login,200,OK,Moderate Load 2-31,text,true,,599,243,50,50,http://backend:8000/api/v1/auth/login,25440,0,2
+1785190824193,26501,GET group detail,200,OK,Moderate Load 2-21,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,26501,0,0
+1785190804753,44708,GET expenses list,200,OK,Moderate Load 2-8,text,true,,10372545,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,44663,0,0
+1785190852236,1,GET index.html,200,OK,Moderate Load 2-31,text,true,,706,377,50,50,http://frontend/,1,0,0
+1785190852738,3,GET JS bundle,200,OK,Moderate Load 2-31,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190824195,27501,GET group detail,200,OK,Moderate Load 2-23,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,27500,0,0
+1785190840501,25223,POST login,200,OK,Moderate Load 2-44,text,true,,599,242,50,50,http://backend:8000/api/v1/auth/login,25222,0,1
+1785190820276,44057,GET group detail,500,Internal Server Error,Moderate Load 2-2,text,false,,174,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,44056,0,0
+1785190820277,44056,GET group detail,500,Internal Server Error,Moderate Load 2-19,text,false,,174,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,44056,0,0
+1785190822501,41832,POST login,500,Internal Server Error,Moderate Load 2-29,text,false,,174,242,50,50,http://backend:8000/api/v1/auth/login,41831,0,1
+1785190866226,1,GET expenses list,Non HTTP response code: org.apache.http.NoHttpResponseException,Non HTTP response message: backend:8000 failed to respond,Moderate Load 2-19,text,false,,2055,0,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,0,0,0
+1785190866227,3,GET index.html,200,OK,Moderate Load 2-29,text,true,,706,177,50,50,http://frontend/,2,0,2
+1785190866228,2,GET index.html,200,OK,Moderate Load 2-44,text,true,,706,377,50,50,http://frontend/,1,0,1
+1785190866730,4,GET JS bundle,200,OK,Moderate Load 2-29,text,true,,242758,201,50,50,http://frontend/assets/index-D6Q1cdzw.js,2,0,0
+1785190866730,4,GET JS bundle,200,OK,Moderate Load 2-44,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,2,0,0
+1785190866738,3,GET index.html,200,OK,Moderate Load 2-19,text,true,,706,377,50,50,http://frontend/,3,0,0
+1785190867235,0,GET group detail,Non HTTP response code: org.apache.http.NoHttpResponseException,Non HTTP response message: backend:8000 failed to respond,Moderate Load 2-29,text,false,,2055,0,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,0,0,0
+1785190867242,2,GET JS bundle,200,OK,Moderate Load 2-19,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190826641,39519,GET group detail,500,Internal Server Error,Moderate Load 2-25,text,false,,174,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,39519,0,0
+1785190825573,40588,GET expenses list,500,Internal Server Error,Moderate Load 2-16,text,false,,174,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,40588,0,0
+1785190820101,46059,POST login,500,Internal Server Error,Moderate Load 2-27,text,false,,174,242,50,50,http://backend:8000/api/v1/auth/login,46059,0,1
+1785190868052,1,GET expenses list,Non HTTP response code: org.apache.http.NoHttpResponseException,Non HTTP response message: backend:8000 failed to respond,Moderate Load 2-25,text,false,,2055,0,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,0,0,0
+1785190868053,2,GET index.html,200,OK,Moderate Load 2-27,text,true,,706,177,50,50,http://frontend/,2,0,1
+1785190868059,3,GET index.html,200,OK,Moderate Load 2-16,text,true,,706,377,50,50,http://frontend/,3,0,0
+1785190826582,40537,GET group detail,200,OK,Moderate Load 2-24,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,40537,0,0
+1785190826100,41019,POST login,200,OK,Moderate Load 2-32,text,true,,599,243,50,50,http://backend:8000/api/v1/auth/login,41019,0,1
+1785190868556,3,GET JS bundle,200,OK,Moderate Load 2-27,text,true,,242758,201,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190868561,3,GET index.html,200,OK,Moderate Load 2-25,text,true,,706,377,50,50,http://frontend/,3,0,0
+1785190868562,2,GET JS bundle,200,OK,Moderate Load 2-16,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190846501,22338,POST login,200,OK,Moderate Load 2-49,text,true,,599,243,50,50,http://backend:8000/api/v1/auth/login,22338,0,0
+1785190828500,39046,POST login,500,Internal Server Error,Moderate Load 2-34,text,false,,174,243,50,50,http://backend:8000/api/v1/auth/login,39046,0,2
+1785190829702,37845,POST login,500,Internal Server Error,Moderate Load 2-35,text,false,,174,243,50,50,http://backend:8000/api/v1/auth/login,37845,0,2
+1785190811627,55961,GET expenses list,200,OK,Moderate Load 2-9,text,true,,10372963,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,55427,0,0
+1785190819269,48323,GET expenses list,200,OK,Moderate Load 2-11,text,true,,10372963,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,47848,0,0
+1785190869011,1,GET index.html,200,OK,Moderate Load 2-32,text,true,,706,377,50,50,http://frontend/,1,0,1
+1785190869059,1,GET group detail,Non HTTP response code: org.apache.http.NoHttpResponseException,Non HTTP response message: backend:8000 failed to respond,Moderate Load 2-27,text,false,,2055,0,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,0,0,0
+1785190869064,2,GET JS bundle,200,OK,Moderate Load 2-25,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190819269,48578,GET expenses list,200,OK,Moderate Load 2-12,text,true,,10372963,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,47988,0,0
+1785190809855,58004,GET expenses list,200,OK,Moderate Load 2-10,text,true,,10372545,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,57463,0,0
+1785190825645,42222,GET expenses list,200,OK,Moderate Load 2-17,text,true,,10372963,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,41734,0,0
+1785190828177,39697,GET group detail,200,OK,Moderate Load 2-26,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,39697,0,0
+1785190846070,23195,GET group detail,200,OK,Moderate Load 2-33,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,23195,0,0
+1785190831919,35956,GET group detail,500,Internal Server Error,Moderate Load 2-28,text,false,,174,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,35956,0,0
+1785190835313,32623,POST login,200,OK,Moderate Load 2-40,text,true,,599,242,50,50,http://backend:8000/api/v1/auth/login,32623,0,1
+1785190835510,32426,POST login,200,OK,Moderate Load 2-41,text,true,,599,242,50,50,http://backend:8000/api/v1/auth/login,32426,0,1
+1785190834501,33435,POST login,200,OK,Moderate Load 2-39,text,true,,599,243,50,50,http://backend:8000/api/v1/auth/login,33435,0,5
+1785190836710,31226,POST login,200,OK,Moderate Load 2-42,text,true,,599,242,50,50,http://backend:8000/api/v1/auth/login,31226,0,2
+1785190832100,35836,POST login,200,OK,Moderate Load 2-37,text,true,,599,243,50,50,http://backend:8000/api/v1/auth/login,35836,0,1
+1785190833301,34636,POST login,200,OK,Moderate Load 2-38,text,true,,599,243,50,50,http://backend:8000/api/v1/auth/login,34636,0,1
+1785190830900,37037,POST login,200,OK,Moderate Load 2-36,text,true,,599,243,50,50,http://backend:8000/api/v1/auth/login,37037,0,1
+1785190867736,1594,GET expenses list,401,Unauthorized,Moderate Load 2-29,text,false,,234,240,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,1594,0,1
+1785190839300,30029,POST login,200,OK,Moderate Load 2-43,text,true,,599,242,50,50,http://backend:8000/api/v1/auth/login,30029,0,1
+1785190841703,27635,POST login,200,OK,Moderate Load 2-45,text,true,,599,242,50,50,http://backend:8000/api/v1/auth/login,27635,0,1
+1785190827168,40794,GET expenses list,200,OK,Moderate Load 2-18,text,true,,10372963,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,40378,0,0
+1785190834915,33042,GET expenses list,200,OK,Moderate Load 2-4,text,true,,10372963,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,32746,0,0
+1785190836880,31084,GET group detail,200,OK,Moderate Load 2-1,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,31084,0,0
+1785190842900,26459,POST login,200,OK,Moderate Load 2-46,text,true,,599,242,50,50,http://backend:8000/api/v1/auth/login,26459,0,0
+1785190819269,48705,GET expenses list,200,OK,Moderate Load 2-14,text,true,,10372963,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,48177,0,0
+1785190835709,32309,POST add expense,201,Created,Moderate Load 2-5,text,true,,546,719,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,32292,0,0
+1785190870860,7,GET index.html,200,OK,Moderate Load 2-49,text,true,,706,377,50,50,http://frontend/,7,0,6
+1785190849767,19685,GET group detail,200,OK,Moderate Load 2-30,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,19685,0,0
+1785190853242,16214,GET group detail,200,OK,Moderate Load 2-31,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,16214,0,0
+1785190819269,48803,GET expenses list,200,OK,Moderate Load 2-13,text,true,,10372963,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,48534,0,0
+1785190867235,2229,GET group detail,200,OK,Moderate Load 2-44,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,2229,0,0
+1785190870906,4,GET index.html,200,OK,Moderate Load 2-35,text,true,,706,177,50,50,http://frontend/,4,0,2
+1785190849111,20356,GET group detail,200,OK,Moderate Load 2-7,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,20356,0,0
+1785190852704,16764,POST add expense,201,Created,Moderate Load 2-8,text,true,,546,719,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,16764,0,0
+1785190815589,52495,GET expenses list,200,OK,Moderate Load 2-15,text,true,,10372963,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,51600,0,0
+1785190870906,16,GET index.html,200,OK,Moderate Load 2-34,text,true,,706,177,50,50,http://frontend/,16,0,14
+1785190845129,24352,POST add expense,201,Created,Moderate Load 2-6,text,true,,546,719,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,24352,0,0
+1785190867745,1743,GET group detail,200,OK,Moderate Load 2-19,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,1743,0,1
+1785190870932,7,GET index.html,200,OK,Moderate Load 2-9,text,true,,706,377,50,50,http://frontend/,7,0,6
+1785190869065,437,GET group detail,200,OK,Moderate Load 2-16,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,437,0,1
+1785190870938,8,GET index.html,200,OK,Moderate Load 2-11,text,true,,706,377,50,50,http://frontend/,8,0,1
+1785190870957,2,GET JS bundle,200,OK,Moderate Load 2-32,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190871005,4,GET expenses list,401,Unauthorized,Moderate Load 2-27,text,false,,234,240,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,4,0,1
+1785190847701,21887,POST login,200,OK,Moderate Load 2-50,text,true,,599,243,50,50,http://backend:8000/api/v1/auth/login,21887,0,1
+1785190845300,24290,POST login,200,OK,Moderate Load 2-48,text,true,,599,242,50,50,http://backend:8000/api/v1/auth/login,24290,0,1
+1785190871011,31,GET group detail,200,OK,Moderate Load 2-25,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,31,0,1
+1785190844099,25625,POST login,200,OK,Moderate Load 2-47,text,true,,599,242,50,50,http://backend:8000/api/v1/auth/login,25625,0,1
+1785190871204,3,GET index.html,200,OK,Moderate Load 2-12,text,true,,706,377,50,50,http://frontend/,3,0,1
+1785190871212,4,GET index.html,200,OK,Moderate Load 2-10,text,true,,706,377,50,50,http://frontend/,4,0,2
+1785190871212,4,GET expenses list,Non HTTP response code: org.apache.http.NoHttpResponseException,Non HTTP response message: backend:8000 failed to respond,Moderate Load 2-28,text,false,,2055,0,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,0,0,0
+1785190871275,1,GET index.html,200,OK,Moderate Load 2-38,text,true,,706,377,50,50,http://frontend/,1,0,1
+1785190871278,2,GET index.html,200,OK,Moderate Load 2-36,text,true,,706,377,50,50,http://frontend/,2,0,2
+1785190871273,8,GET index.html,200,OK,Moderate Load 2-41,text,true,,706,377,50,50,http://frontend/,8,0,7
+1785190871275,8,GET index.html,200,OK,Moderate Load 2-40,text,true,,706,377,50,50,http://frontend/,8,0,1
+1785190871279,6,GET index.html,200,OK,Moderate Load 2-42,text,true,,706,377,50,50,http://frontend/,6,0,3
+1785190871282,4,GET index.html,200,OK,Moderate Load 2-37,text,true,,706,377,50,50,http://frontend/,4,0,1
+1785190871276,10,GET index.html,200,OK,Moderate Load 2-39,text,true,,706,377,50,50,http://frontend/,10,0,6
+1785190871285,3,GET index.html,200,OK,Moderate Load 2-45,text,true,,706,377,50,50,http://frontend/,3,0,0
+1785190871306,2,GET index.html,200,OK,Moderate Load 2-46,text,true,,706,377,50,50,http://frontend/,2,0,1
+1785190871314,2,GET index.html,200,OK,Moderate Load 2-43,text,true,,706,377,50,50,http://frontend/,2,0,1
+1785190871369,4,GET index.html,200,OK,Moderate Load 2-17,text,true,,706,377,50,50,http://frontend/,4,0,0
+1785190871368,9,GET JS bundle,200,OK,Moderate Load 2-49,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,8,0,0
+1785190871376,2,GET index.html,200,OK,Moderate Load 2-5,text,true,,706,377,50,50,http://frontend/,2,0,1
+1785190871378,1,GET index.html,200,OK,Moderate Load 2-29,text,true,,706,177,50,50,http://frontend/,1,0,0
+1785190871382,2,GET index.html,200,OK,Moderate Load 2-14,text,true,,706,377,50,50,http://frontend/,2,0,1
+1785190871413,2,GET index.html,200,OK,Moderate Load 2-8,text,true,,706,377,50,50,http://frontend/,2,0,1
+1785190871411,6,GET JS bundle,200,OK,Moderate Load 2-35,text,true,,242758,201,50,50,http://frontend/assets/index-D6Q1cdzw.js,2,0,0
+1785190871423,3,GET JS bundle,200,OK,Moderate Load 2-34,text,true,,242758,201,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190871426,2,GET index.html,200,OK,Moderate Load 2-6,text,true,,706,377,50,50,http://frontend/,2,0,1
+1785190871440,4,GET index.html,200,OK,Moderate Load 2-13,text,true,,706,377,50,50,http://frontend/,4,0,2
+1785190871442,2,GET JS bundle,200,OK,Moderate Load 2-9,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190871447,2,GET index.html,200,OK,Moderate Load 2-15,text,true,,706,377,50,50,http://frontend/,2,0,1
+1785190871449,3,GET JS bundle,200,OK,Moderate Load 2-11,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190871450,2,GET index.html,200,OK,Moderate Load 2-4,text,true,,706,377,50,50,http://frontend/,2,0,1
+1785190871524,1,GET index.html,200,OK,Moderate Load 2-27,text,true,,706,177,50,50,http://frontend/,1,0,0
+1785190871534,4,GET index.html,200,OK,Moderate Load 2-50,text,true,,706,377,50,50,http://frontend/,4,0,1
+1785190871536,3,GET index.html,200,OK,Moderate Load 2-48,text,true,,706,377,50,50,http://frontend/,3,0,2
+1785190871671,3,GET index.html,200,OK,Moderate Load 2-47,text,true,,706,377,50,50,http://frontend/,3,0,1
+1785190871708,1,GET JS bundle,200,OK,Moderate Load 2-12,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190871717,2,GET JS bundle,200,OK,Moderate Load 2-10,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190871753,2,GET index.html,200,OK,Moderate Load 2-28,text,true,,706,377,50,50,http://frontend/,2,0,0
+1785190871777,2,GET JS bundle,200,OK,Moderate Load 2-38,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190871781,2,GET JS bundle,200,OK,Moderate Load 2-36,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190871781,2,GET JS bundle,200,OK,Moderate Load 2-41,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,2,0,0
+1785190871784,2,GET JS bundle,200,OK,Moderate Load 2-40,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190871787,3,GET JS bundle,200,OK,Moderate Load 2-42,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,2,0,0
+1785190871788,2,GET JS bundle,200,OK,Moderate Load 2-37,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190871788,2,GET JS bundle,200,OK,Moderate Load 2-39,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,2,0,0
+1785190871789,2,GET JS bundle,200,OK,Moderate Load 2-45,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190871810,2,GET JS bundle,200,OK,Moderate Load 2-46,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190871817,2,GET JS bundle,200,OK,Moderate Load 2-43,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190871874,1,GET JS bundle,200,OK,Moderate Load 2-17,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190871879,2,GET JS bundle,200,OK,Moderate Load 2-5,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190871880,1,GET JS bundle,200,OK,Moderate Load 2-29,text,true,,242758,201,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190871885,1,GET JS bundle,200,OK,Moderate Load 2-14,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,0,0,0
+1785190871916,1,GET JS bundle,200,OK,Moderate Load 2-8,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190871917,1,GET group detail,Non HTTP response code: org.apache.http.NoHttpResponseException,Non HTTP response message: backend:8000 failed to respond,Moderate Load 2-35,text,false,,2055,0,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,0,0,0
+1785190871927,0,GET group detail,Non HTTP response code: org.apache.http.NoHttpResponseException,Non HTTP response message: backend:8000 failed to respond,Moderate Load 2-34,text,false,,2055,0,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,0,0,0
+1785190871929,2,GET JS bundle,200,OK,Moderate Load 2-6,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190871945,3,GET JS bundle,200,OK,Moderate Load 2-13,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190871950,2,GET JS bundle,200,OK,Moderate Load 2-15,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,0,0,0
+1785190871953,1,GET JS bundle,200,OK,Moderate Load 2-4,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,0,0,0
+1785190872026,1,GET JS bundle,200,OK,Moderate Load 2-27,text,true,,242758,201,50,50,http://frontend/assets/index-D6Q1cdzw.js,0,0,0
+1785190872038,2,GET JS bundle,200,OK,Moderate Load 2-50,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190872039,2,GET JS bundle,200,OK,Moderate Load 2-48,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190872174,1,GET JS bundle,200,OK,Moderate Load 2-47,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190872256,1,GET JS bundle,200,OK,Moderate Load 2-28,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190872676,9759,GET group detail,Non HTTP response code: java.net.SocketException,Non HTTP response message: Connection reset,Moderate Load 2-47,text,false,,2437,0,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,0,0,0
+1785190872527,20712,GET group detail,401,Unauthorized,Moderate Load 2-27,text,false,,234,231,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,20712,0,0
+1785190872382,20857,GET group detail,401,Unauthorized,Moderate Load 2-29,text,false,,234,231,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,20857,0,0
+1785190872290,27497,GET group detail,200,OK,Moderate Load 2-37,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,27497,0,0
+1785190872419,30706,GET expenses list,401,Unauthorized,Moderate Load 2-35,text,false,,234,240,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,30706,0,1
+1785190905011,2,GET index.html,200,OK,Moderate Load 2-35,text,true,,706,177,50,50,http://frontend/,2,0,0
+1785190872428,31213,GET expenses list,401,Unauthorized,Moderate Load 2-34,text,false,,234,240,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,31213,0,0
+1785190905514,3,GET JS bundle,200,OK,Moderate Load 2-35,text,true,,242758,201,50,50,http://frontend/assets/index-D6Q1cdzw.js,0,0,0
+1785190905523,2,GET index.html,200,OK,Moderate Load 2-34,text,true,,706,177,50,50,http://frontend/,2,0,0
+1785190906026,3,GET JS bundle,200,OK,Moderate Load 2-34,text,true,,242758,201,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190893739,11186,GET expenses list,401,Unauthorized,Moderate Load 2-29,text,false,,234,240,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,11186,0,0
+1785190893741,11184,GET expenses list,401,Unauthorized,Moderate Load 2-27,text,false,,234,240,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,11184,0,0
+1785190906809,2,GET index.html,200,OK,Moderate Load 2-29,text,true,,706,177,50,50,http://frontend/,2,0,0
+1785190906809,3,GET index.html,200,OK,Moderate Load 2-27,text,true,,706,177,50,50,http://frontend/,2,0,0
+1785190907312,3,GET JS bundle,200,OK,Moderate Load 2-27,text,true,,242758,201,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190907312,4,GET JS bundle,200,OK,Moderate Load 2-29,text,true,,242758,201,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190840313,68538,GET expenses list,200,OK,Moderate Load 2-3,text,true,,10372963,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,68438,0,0
+1785190871302,39362,GET expenses list,200,OK,Moderate Load 2-1,text,true,,10374211,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,38784,0,1
+1785190912180,14,GET index.html,200,OK,Moderate Load 2-3,text,true,,706,377,50,50,http://frontend/,14,0,13
+1785190912694,4,GET JS bundle,200,OK,Moderate Load 2-3,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190852586,57914,GET expenses list,200,OK,Moderate Load 2-21,text,true,,10373379,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,57004,0,0
+1785190913832,2,GET index.html,200,OK,Moderate Load 2-21,text,true,,706,377,50,50,http://frontend/,2,0,1
+1785190914335,4,GET JS bundle,200,OK,Moderate Load 2-21,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190869010,45170,GET expenses list,200,OK,Moderate Load 2-24,text,true,,10373379,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,41445,0,0
+1785190906017,11124,GET group detail,401,Unauthorized,Moderate Load 2-35,text,false,,234,231,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,11124,0,0
+1785190871210,44659,GET expenses list,200,OK,Moderate Load 2-33,text,true,,10374211,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,43462,0,0
+1785190906530,10808,GET group detail,401,Unauthorized,Moderate Load 2-34,text,false,,234,231,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,10808,0,0
+1785190841267,73272,GET expenses list,200,OK,Moderate Load 2-22,text,true,,10373379,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,72786,0,0
+1785190836689,76504,GET expenses list,200,OK,Moderate Load 2-20,text,true,,10372963,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,75920,0,0
+1785190917503,2,GET index.html,200,OK,Moderate Load 2-24,text,true,,706,377,50,50,http://frontend/,2,0,1
+1785190907816,9717,GET group detail,401,Unauthorized,Moderate Load 2-27,text,false,,234,231,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,9717,0,0
+1785190853587,61146,GET expenses list,200,OK,Moderate Load 2-23,text,true,,10374211,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,60609,0,0
+1785190866226,48532,GET expenses list,200,OK,Moderate Load 2-2,text,true,,10374211,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,48096,0,2
+1785190907816,9875,GET group detail,401,Unauthorized,Moderate Load 2-29,text,false,,234,231,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,9875,0,0
+1785190871210,45153,GET expenses list,200,OK,Moderate Load 2-26,text,true,,10374211,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,44948,0,0
+1785190917909,1,GET index.html,200,OK,Moderate Load 2-20,text,true,,706,377,50,50,http://frontend/,1,0,1
+1785190872283,44290,GET group detail,200,OK,Moderate Load 2-36,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,44290,0,0
+1785190918005,3,GET JS bundle,200,OK,Moderate Load 2-24,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190918059,3,GET index.html,200,OK,Moderate Load 2-23,text,true,,706,377,50,50,http://frontend/,3,0,2
+1785190918091,2,GET index.html,200,OK,Moderate Load 2-2,text,true,,706,377,50,50,http://frontend/,2,0,1
+1785190918253,12,GET index.html,200,OK,Moderate Load 2-26,text,true,,706,377,50,50,http://frontend/,12,0,1
+1785190918411,3,GET JS bundle,200,OK,Moderate Load 2-20,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190918563,3,GET JS bundle,200,OK,Moderate Load 2-23,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190918594,4,GET JS bundle,200,OK,Moderate Load 2-2,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190918766,3,GET JS bundle,200,OK,Moderate Load 2-26,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190872291,45637,GET group detail,200,OK,Moderate Load 2-39,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,45636,0,0
+1785190871460,46656,GET group detail,200,OK,Moderate Load 2-32,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,46656,0,0
+1785190872290,46211,GET group detail,200,OK,Moderate Load 2-42,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,46211,0,0
+1785190872284,46217,GET group detail,200,OK,Moderate Load 2-41,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,46217,0,0
+1785190872279,46222,GET group detail,200,OK,Moderate Load 2-38,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,46222,0,0
+1785190872312,46189,GET group detail,200,OK,Moderate Load 2-46,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,46189,0,0
+1785190872319,46502,GET group detail,200,OK,Moderate Load 2-43,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,46502,0,0
+1785190872286,46535,GET group detail,200,OK,Moderate Load 2-40,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,46535,0,0
+1785190917640,3314,GET expenses list,401,Unauthorized,Moderate Load 2-35,text,false,,234,240,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,3314,0,0
+1785190871409,48203,GET expenses list,200,OK,Moderate Load 2-44,text,true,,10374211,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,47562,0,0
+1785190872291,47635,GET group detail,200,OK,Moderate Load 2-45,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,47635,0,0
+1785190917837,3462,GET expenses list,401,Unauthorized,Moderate Load 2-34,text,false,,234,240,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,3462,0,0
+1785190871878,48048,GET group detail,200,OK,Moderate Load 2-49,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,48048,0,0
+1785190871542,48510,GET expenses list,200,OK,Moderate Load 2-25,text,true,,10374211,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,48038,0,0
+1785190921463,2,GET index.html,200,OK,Moderate Load 2-35,text,true,,706,177,50,50,http://frontend/,2,0,0
+1785190921808,2,GET index.html,200,OK,Moderate Load 2-34,text,true,,706,177,50,50,http://frontend/,2,0,0
+1785190921934,2,GET index.html,200,OK,Moderate Load 2-25,text,true,,706,377,50,50,http://frontend/,2,0,1
+1785190921966,2,GET JS bundle,200,OK,Moderate Load 2-35,text,true,,242758,201,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190918191,3887,GET expenses list,401,Unauthorized,Moderate Load 2-29,text,false,,234,240,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,3887,0,0
+1785190918033,4212,GET expenses list,401,Unauthorized,Moderate Load 2-27,text,false,,234,240,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,4212,0,0
+1785190922311,2,GET JS bundle,200,OK,Moderate Load 2-34,text,true,,242758,201,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190922436,3,GET JS bundle,200,OK,Moderate Load 2-25,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190922585,3,GET index.html,200,OK,Moderate Load 2-29,text,true,,706,177,50,50,http://frontend/,3,0,0
+1785190922755,3,GET index.html,200,OK,Moderate Load 2-27,text,true,,706,177,50,50,http://frontend/,3,0,0
+1785190923088,2,GET JS bundle,200,OK,Moderate Load 2-29,text,true,,242758,201,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190923259,1,GET JS bundle,200,OK,Moderate Load 2-27,text,true,,242758,201,50,50,http://frontend/assets/index-D6Q1cdzw.js,0,0,0
+1785190871447,50903,GET expenses list,200,OK,Moderate Load 2-16,text,true,,10374211,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,49257,0,0
+1785190924227,2,GET index.html,200,OK,Moderate Load 2-16,text,true,,706,377,50,50,http://frontend/,2,0,1
+1785190924729,2,GET JS bundle,200,OK,Moderate Load 2-16,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190872540,51098,GET group detail,200,OK,Moderate Load 2-50,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,51098,0,0
+1785190872210,51791,GET group detail,200,OK,Moderate Load 2-12,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,51791,0,1
+1785190872541,51460,GET group detail,200,OK,Moderate Load 2-48,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,51460,0,0
+1785190871945,52056,GET group detail,200,OK,Moderate Load 2-9,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,52056,0,0
+1785190871365,52636,POST add expense,201,Created,Moderate Load 2-18,text,true,,546,719,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,52636,0,28
+1785190871952,52049,GET group detail,200,OK,Moderate Load 2-11,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,52049,0,1
+1785190872220,51782,GET group detail,500,Internal Server Error,Moderate Load 2-10,text,false,,174,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,51782,0,0
+1785190925875,5,GET index.html,200,OK,Moderate Load 2-18,text,true,,706,377,50,50,http://frontend/,5,0,1
+1785190925875,134,GET expenses list,Non HTTP response code: java.net.SocketException,Non HTTP response message: Connection reset,Moderate Load 2-10,text,false,,2437,0,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,0,0,0
+1785190871448,53251,GET expenses list,200,OK,Moderate Load 2-19,text,true,,10374211,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,52188,0,0
+1785190872376,52445,GET group detail,200,OK,Moderate Load 2-17,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,52445,0,1
+1785190872382,52442,GET group detail,200,OK,Moderate Load 2-5,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,52442,0,0
+1785190917751,8446,POST add expense,201,Created,Moderate Load 2-33,text,true,,546,719,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,8446,0,18
+1785190926381,3,GET JS bundle,200,OK,Moderate Load 2-18,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,0,0,0
+1785190926517,2,GET index.html,200,OK,Moderate Load 2-10,text,true,,706,377,50,50,http://frontend/,2,0,0
+1785190919067,7538,GET group detail,200,OK,Moderate Load 2-23,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,7538,0,1
+1785190922469,4136,GET group detail,401,Unauthorized,Moderate Load 2-35,text,false,,234,231,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,4136,0,0
+1785190872386,52846,GET group detail,200,OK,Moderate Load 2-14,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,52846,0,1
+1785190922813,3792,GET group detail,401,Unauthorized,Moderate Load 2-34,text,false,,234,231,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,3792,0,0
+1785190926698,2,GET index.html,200,OK,Moderate Load 2-33,text,true,,706,377,50,50,http://frontend/,2,0,1
+1785190927020,1,GET JS bundle,200,OK,Moderate Load 2-10,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190927200,4,GET JS bundle,200,OK,Moderate Load 2-33,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,2,0,0
+1785190923760,6003,GET group detail,401,Unauthorized,Moderate Load 2-27,text,false,,234,231,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,6003,0,0
+1785190923590,6173,GET group detail,401,Unauthorized,Moderate Load 2-29,text,false,,234,231,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,6173,0,0
+1785190872452,55938,GET group detail,200,OK,Moderate Load 2-15,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,55938,0,0
+1785190871402,57083,GET expenses list,200,OK,Moderate Load 2-31,text,true,,10374211,440,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,56986,0,0
+1785190872454,56144,GET group detail,200,OK,Moderate Load 2-4,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,56144,0,1
+1785190872757,55870,GET group detail,200,OK,Moderate Load 2-28,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,55869,0,1
+1785190914839,17329,GET group detail,200,OK,Moderate Load 2-21,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,17329,0,1
+1785190927106,5061,GET expenses list,401,Unauthorized,Moderate Load 2-35,text,false,,234,240,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,5061,0,0
+1785190913199,18969,GET group detail,200,OK,Moderate Load 2-3,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,18969,0,1
+1785190917865,14302,POST add expense,201,Created,Moderate Load 2-22,text,true,,546,719,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,14302,0,12
+1785190919099,13068,GET group detail,200,OK,Moderate Load 2-2,text,true,,3014,431,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,13068,0,0
+1785190934008,2,GET index.html,200,OK,Moderate Load 2-22,text,true,,706,377,50,50,http://frontend/,2,0,1
+1785190934013,2,GET index.html,200,OK,Moderate Load 2-35,text,true,,706,177,50,50,http://frontend/,2,0,1
+1785190934511,3,GET JS bundle,200,OK,Moderate Load 2-22,text,true,,242758,401,50,50,http://frontend/assets/index-D6Q1cdzw.js,1,0,0
+1785190934516,4,GET JS bundle,200,OK,Moderate Load 2-35,text,true,,242758,201,50,50,http://frontend/assets/index-D6Q1cdzw.js,0,0,0
+1785190927106,9241,GET expenses list,401,Unauthorized,Moderate Load 2-34,text,false,,234,240,50,50,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,9241,0,0
+1785190938192,3,GET index.html,200,OK,Moderate Load 2-34,text,true,,706,177,50,50,http://frontend/,3,0,1
+1785190938696,2,GET JS bundle,200,OK,Moderate Load 2-34,text,true,,242758,201,50,50,http://frontend/assets/index-D6Q1cdzw.js,0,0,0
+1785190882936,54633,GET expenses list,500,Internal Server Error,Moderate Load 2-47,text,false,,174,440,49,49,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,54633,0,1
+1785190872418,65151,GET group detail,200,OK,Moderate Load 2-8,text,true,,3014,431,49,49,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,65151,0,1
+1785190872431,65138,GET group detail,200,OK,Moderate Load 2-6,text,true,,3014,431,49,49,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,65138,0,1
+1785190926578,12364,POST add expense,201,Created,Moderate Load 2-19,text,true,,546,719,49,49,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,12364,0,0
+1785190930263,10320,GET expenses list,401,Unauthorized,Moderate Load 2-29,text,false,,234,240,45,45,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,10320,0,6
+1785190919269,23143,GET group detail,200,OK,Moderate Load 2-26,text,true,,3014,431,44,44,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,23142,0,2
+1785190872448,68648,GET group detail,200,OK,Moderate Load 2-13,text,true,,3014,431,43,43,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,68648,0,1
+1785190912546,32363,POST add expense,201,Created,Moderate Load 2-1,text,true,,548,721,42,42,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,32362,0,0
+1785190930263,14645,GET expenses list,401,Unauthorized,Moderate Load 2-27,text,false,,234,240,42,42,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,14645,0,2
+1785190871414,72653,GET expenses list,200,OK,Moderate Load 2-7,text,true,,10374211,440,40,40,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,72119,0,1
+1785190871396,74868,GET expenses list,200,OK,Moderate Load 2-30,text,true,,10374211,440,39,39,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,72424,0,0
+1785190935020,14358,GET group detail,401,Unauthorized,Moderate Load 2-35,text,false,,234,231,38,38,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,14358,0,1
+1785190918508,38473,GET group detail,500,Internal Server Error,Moderate Load 2-24,text,false,,174,431,37,37,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,38473,0,1
+1785190925232,33076,GET group detail,200,OK,Moderate Load 2-16,text,true,,3014,431,36,36,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,33076,0,0
+1785190919989,38319,GET expenses list,500,Internal Server Error,Moderate Load 2-32,text,false,,174,440,36,36,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,38319,0,1
+1785190918915,42845,GET group detail,200,OK,Moderate Load 2-20,text,true,,3014,431,34,34,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,42845,0,0
+1785190921494,46905,POST add expense,500,Internal Server Error,Moderate Load 2-44,text,false,,174,719,33,33,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,46905,0,11
+1785190922940,45459,GET group detail,500,Internal Server Error,Moderate Load 2-25,text,false,,174,431,33,33,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,45459,0,0
+1785190920697,47702,GET expenses list,500,Internal Server Error,Moderate Load 2-43,text,false,,174,440,33,33,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,47702,0,0
+1785190920375,51757,GET expenses list,500,Internal Server Error,Moderate Load 2-46,text,false,,174,440,30,30,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,51757,0,1
+1785190925875,46257,GET expenses list,500,Internal Server Error,Moderate Load 2-9,text,false,,174,440,30,30,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,46257,0,0
+1785190925875,46257,GET expenses list,500,Internal Server Error,Moderate Load 2-11,text,false,,174,440,30,30,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,46257,0,0
+1785190930500,49709,GET expenses list,500,Internal Server Error,Moderate Load 2-28,text,false,,174,440,27,27,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,49709,0,0
+1785190927704,52505,GET group detail,500,Internal Server Error,Moderate Load 2-33,text,false,,174,431,27,27,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,52505,0,0
+1785190930364,49845,POST add expense,500,Internal Server Error,Moderate Load 2-31,text,false,,174,721,27,27,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,49845,0,9
+1785190930472,49738,GET expenses list,500,Internal Server Error,Moderate Load 2-4,text,false,,174,440,27,27,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,49738,0,0
+1785190935014,46535,GET group detail,500,Internal Server Error,Moderate Load 2-22,text,false,,174,431,27,27,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,46535,0,0
+1785190927522,52688,GET group detail,500,Internal Server Error,Moderate Load 2-10,text,false,,174,431,27,27,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,52688,0,1
+1785190934008,47542,GET expenses list,500,Internal Server Error,Moderate Load 2-21,text,false,,174,440,27,27,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,47542,0,0
+1785190925875,54335,GET expenses list,500,Internal Server Error,Moderate Load 2-48,text,false,,174,440,27,27,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,54335,0,0
+1785190926885,53325,GET group detail,500,Internal Server Error,Moderate Load 2-18,text,false,,174,431,27,27,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da,53325,0,0
+1785190927106,53104,GET expenses list,500,Internal Server Error,Moderate Load 2-14,text,false,,174,440,27,27,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,53104,0,0
+1785190926698,53512,GET expenses list,500,Internal Server Error,Moderate Load 2-5,text,false,,174,440,27,27,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,53512,0,0
+1785190926695,53515,GET expenses list,500,Internal Server Error,Moderate Load 2-17,text,false,,174,440,27,27,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,53515,0,0
+1785190919801,62009,GET expenses list,200,OK,Moderate Load 2-39,text,true,,10375875,440,15,15,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,61012,0,1
+1785190930263,51606,GET expenses list,200,OK,Moderate Load 2-15,text,true,,10376293,440,14,14,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,50499,0,0
+1785190921800,60082,GET expenses list,200,OK,Moderate Load 2-49,text,true,,10375459,440,14,14,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,59065,0,1
+1785190920375,61567,GET expenses list,200,OK,Moderate Load 2-38,text,true,,10376293,440,12,12,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,60541,0,1
+1785190920374,61604,GET expenses list,200,OK,Moderate Load 2-42,text,true,,10375043,440,11,11,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,60825,0,1
+1785190900288,80326,GET expenses list,200,OK,Moderate Load 2-37,text,true,,10375043,440,11,11,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,79746,0,2
+1785190921800,60292,GET expenses list,200,OK,Moderate Load 2-45,text,true,,10376293,440,9,9,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,59455,0,1
+1785190920695,61437,GET expenses list,200,OK,Moderate Load 2-40,text,true,,10376293,440,8,8,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,60610,0,1
+1785190927106,55034,GET expenses list,200,OK,Moderate Load 2-23,text,true,,10375459,440,8,8,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,54249,0,0
+1785190918447,63701,GET expenses list,200,OK,Moderate Load 2-36,text,true,,10375459,440,7,7,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,63239,0,1
+1785190920374,61991,GET expenses list,200,OK,Moderate Load 2-41,text,true,,10375043,440,5,5,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,61361,0,1
+1785190925875,56515,GET expenses list,200,OK,Moderate Load 2-12,text,true,,10376293,440,4,4,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,55985,0,0
+1785190934008,49768,GET expenses list,200,OK,Moderate Load 2-2,text,true,,10376293,440,3,3,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,49624,0,1
+1785190925512,56940,GET expenses list,200,OK,Moderate Load 2-50,text,true,,10376293,440,2,2,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,56541,0,1
+1785190934008,49817,GET expenses list,200,OK,Moderate Load 2-3,text,true,,10376293,440,1,1,http://backend:8000/api/v1/groups/d7dc6a5f-d813-4714-950d-b341f39ab1da/expenses,49310,0,0

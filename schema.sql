@@ -37,6 +37,13 @@ CREATE TABLE IF NOT EXISTS group_members (
     CONSTRAINT uq_group_user UNIQUE (group_id, user_id)
 );
 
+-- Assignment 3 server-side optimization: group_members is looked up by
+-- both group_id (membership checks, member listing) and user_id (list-my-
+-- groups) on every request; without these, Postgres sequentially scans the
+-- table (see monitoring/jmeter baseline results for the measured impact).
+CREATE INDEX IF NOT EXISTS ix_group_members_group_id ON group_members (group_id);
+CREATE INDEX IF NOT EXISTS ix_group_members_user_id ON group_members (user_id);
+
 CREATE TABLE IF NOT EXISTS expenses (
     id               VARCHAR PRIMARY KEY,
     group_id         VARCHAR      NOT NULL REFERENCES groups(id) ON DELETE CASCADE,
@@ -51,6 +58,13 @@ CREATE TABLE IF NOT EXISTS expenses (
     created_at       TIMESTAMP    NOT NULL DEFAULT NOW()
 );
 
+-- Assignment 3 server-side optimization: the hottest read (list a group's
+-- expenses) filters on group_id and sorts by created_at DESC. A composite
+-- index matching both the WHERE and ORDER BY lets Postgres walk the index
+-- in the required order instead of sequentially scanning + sorting the
+-- result on disk (measured: 218ms -> 75ms via EXPLAIN ANALYZE).
+CREATE INDEX IF NOT EXISTS ix_expenses_group_id_created_at ON expenses (group_id, created_at);
+
 CREATE TABLE IF NOT EXISTS expense_shares (
     id              VARCHAR PRIMARY KEY,
     expense_id      VARCHAR      NOT NULL REFERENCES expenses(id) ON DELETE CASCADE,
@@ -58,6 +72,11 @@ CREATE TABLE IF NOT EXISTS expense_shares (
     share_amount    FLOAT        NOT NULL CHECK (share_amount >= 0),
     settled         BOOLEAN      NOT NULL DEFAULT FALSE
 );
+
+-- Assignment 3 server-side optimization: the joinedload of shares onto the
+-- expense list query joins on expense_id; without this index that join is
+-- also a sequential scan over every share row.
+CREATE INDEX IF NOT EXISTS ix_expense_shares_expense_id ON expense_shares (expense_id);
 
 CREATE TABLE IF NOT EXISTS refresh_tokens (
     id              VARCHAR PRIMARY KEY,

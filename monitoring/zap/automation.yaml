@@ -1,0 +1,70 @@
+env:
+  contexts:
+    - name: ledgr
+      urls:
+        - "http://backend:8000"
+        - "http://frontend"
+      includePaths:
+        - "http://backend:8000.*"
+        - "http://frontend.*"
+  parameters:
+    failOnError: false
+    progressToStdout: true
+
+jobs:
+  - type: openapi
+    parameters:
+      apiUrl: "http://backend:8000/openapi.json"
+      targetUrl: "http://backend:8000/"
+      context: ledgr
+
+  - type: spider
+    parameters:
+      context: ledgr
+      url: "http://frontend/"
+      maxDuration: 3
+
+  - type: passiveScan-wait
+    parameters:
+      maxDuration: 3
+
+  - type: activeScan
+    parameters:
+      context: ledgr
+      policy: "Default Policy"
+      maxRuleDurationInMins: 2
+      maxScanDurationInMins: 15
+
+  - type: report
+    parameters:
+      template: "traditional-html"
+      reportDir: "/zap/wrk/reports"
+      reportFile: "zap-report"
+      reportTitle: "LEDGR API - OWASP ZAP Report"
+      reportDescription: "Automated headless scan of the LEDGR Split Studio API (via OpenAPI import) and frontend (via spider)."
+    risks:
+      - low
+      - medium
+      - high
+      - info
+    confidences:
+      - low
+      - medium
+      - high
+      - confirmed
+
+  - type: report
+    parameters:
+      template: "traditional-json"
+      reportDir: "/zap/wrk/reports"
+      reportFile: "zap-report"
+    risks:
+      - low
+      - medium
+      - high
+      - info
+    confidences:
+      - low
+      - medium
+      - high
+      - confirmed

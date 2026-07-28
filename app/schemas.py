@@ -68,15 +68,30 @@ class GroupCreateRequest(BaseModel):
     member_emails: List[EmailStr] = Field(default_factory=list)
 
 
+class GroupMemberResponse(BaseModel):
+    user_id: str
+    full_name: str
+    email: EmailStr
+    is_group_admin: bool
+
+    class Config:
+        from_attributes = True
+
+
 class GroupResponse(BaseModel):
     id: str
     name: str
     created_by: str
     created_at: datetime
     member_count: int
+    members: List[GroupMemberResponse] = Field(default_factory=list)
 
     class Config:
         from_attributes = True
+
+
+class GroupListResponse(BaseModel):
+    groups: List[GroupResponse]
 
 
 # ── Expense / Split Studio schemas ────────────────────────────────────────

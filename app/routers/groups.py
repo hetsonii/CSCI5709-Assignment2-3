@@ -7,13 +7,66 @@ Postman.
 
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.orm import Session
+from sqlalchemy import func
 
 from app.database import get_db
 from app.models import Group, GroupMember, User
-from app.schemas import GroupCreateRequest, GroupResponse
+from app.schemas import GroupCreateRequest, GroupResponse, GroupListResponse, GroupMemberResponse
 from app.security import get_current_user
 
 router = APIRouter(prefix="/api/v1/groups", tags=["Split Studio - Groups"])
+
+
+def _members_for_group(db: Session, group_id: str) -> list[GroupMemberResponse]:
+    rows = (
+        db.query(GroupMember, User)
+        .join(User, User.id == GroupMember.user_id)
+        .filter(GroupMember.group_id == group_id)
+        .all()
+    )
+    return [
+        GroupMemberResponse(
+            user_id=user.id,
+            full_name=user.full_name,
+            email=user.email,
+            is_group_admin=gm.is_group_admin,
+        )
+        for gm, user in rows
+    ]
+
+
+@router.get(
+    "",
+    response_model=GroupListResponse,
+    responses={401: {"description": "Missing or invalid bearer token."}},
+)
+def list_my_groups(
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user),
+):
+    """List every group the current user is a member of, with member counts."""
+    rows = (
+        db.query(Group, func.count(GroupMember.id))
+        .join(GroupMember, GroupMember.group_id == Group.id)
+        .filter(
+            Group.id.in_(
+                db.query(GroupMember.group_id).filter(GroupMember.user_id == current_user.id)
+            )
+        )
+        .group_by(Group.id)
+        .order_by(Group.created_at.desc())
+        .all()
+    )
+    return GroupListResponse(
+        groups=[
+            GroupResponse(
+                id=g.id, name=g.name, created_by=g.created_by,
+                created_at=g.created_at, member_count=count,
+                members=_members_for_group(db, g.id),
+            )
+            for g, count in rows
+        ]
+    )
 
 
 @router.post(
@@ -50,6 +103,7 @@ def create_group(
         created_by=group.created_by,
         created_at=group.created_at,
         member_count=added,
+        members=_members_for_group(db, group.id),
     )
 
 
@@ -84,4 +138,5 @@ def get_group(
     return GroupResponse(
         id=group.id, name=group.name, created_by=group.created_by,
         created_at=group.created_at, member_count=member_count,
+        members=_members_for_group(db, group_id),
     )
